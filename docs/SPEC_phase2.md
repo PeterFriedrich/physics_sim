@@ -10,7 +10,7 @@ on the home page.
 
 | Unit | Simulation (catalog id) | The student changes | The student reads off |
 |---|---|---|---|
-| 30 A Momentum and Impulse | 2-D collisions (`collisions2d`) | masses, speed, aim offset, elastic/inelastic | final speeds and directions; p<sub>x</sub>, p<sub>y</sub> before/after; tip-to-tail vector diagram |
+| 30 A Momentum and Impulse | 2-D collisions (`collisions2d`) | masses, disc 1 speed, disc 2 speed and direction (0 = at rest), aim offset, elastic/inelastic | final speeds and directions; p<sub>x</sub>, p<sub>y</sub> before/after; tip-to-tail vector diagram |
 | 30 B Forces and Fields | Coulomb's law and electric fields (`coulomb`) | up to three point charges (drag to move, µC) | separation, Coulomb force between 1 and 2, net force on each charge, E at a draggable probe |
 | 30 B Forces and Fields | Charge between parallel plates (`plates`) | particle, entry speed, ΔV, plate gap and length, polarity | E = ΔV/d, F, a, time between plates, deflection or where it hits, exit velocity |
 
