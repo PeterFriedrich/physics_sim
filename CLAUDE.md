@@ -11,6 +11,7 @@ A static web app of interactive physics simulations for tutoring the Alberta Phy
 - `docs/SPEC_phase4.md` — phase 4: the rest of Physics 30.
 - `docs/SPEC_phase5.md` — phase 5: Compton scattering, qualitative induction, quarks.
 - `docs/DATA_SHEET.md` — both courses' data sheets, transcribed. **Check a constant or an "is it on the sheet?" question here first.**
+- **Source material** (textbooks, answer keys, review packages, student notes) lives in the private repo `tutoring-sources` (`~/tutoring-sources`), never here: this public repo gets derived facts plus a citation (`source_id` + page). Reuse its `scripts/extract_text.py`; don't write an extractor or OCR step here. Protocol: `knowledge-distillery` `docs/SIBLINGS.md` (owner-approved 2026-12-10).
 - `docs/ARCHITECTURE.md` — module contracts (physics / lib / sims / catalog) and the sim page contract. Read before a new module or a change to a shared helper.
 - `docs/TOKEN_EFFICIENCY.md` — context/token hygiene. Read before bulk-reading screenshots or summaries.
 - `docs/AUDIT_LEDGER.md` — coverage map of executed audit runs. **Add a row when an audit executes; check it before scoping a new one.**
